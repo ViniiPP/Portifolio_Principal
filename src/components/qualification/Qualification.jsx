@@ -86,7 +86,7 @@ export const Qualification = () => {
                                 UPF
                             </span>
                             <div className="qualification__calender">
-                                <i className="uil uil-calendar-alt"></i> 02/2023 - 01/2024
+                                <i className="uil uil-calendar-alt"></i> 01/2023 - 01/2024
                             </div>
                         </div>
                     </div>
@@ -100,7 +100,7 @@ export const Qualification = () => {
                                 Atitus Educação
                             </span>
                             <div className="qualification__calender">
-                                <i className="uil uil-calendar-alt"></i> 2024 - Presente
+                                <i className="uil uil-calendar-alt"></i> 2024 - 2027
                             </div>
                         </div>
 
@@ -119,21 +119,6 @@ export const Qualification = () => {
                     }
                 >
                     <div className="qualification__data">
-                        <div>
-                            <h3 className="qualification__title">Assistente de Loja</h3>
-                            <span className="qualification__subtitle">Bizz Store</span>
-                            <div className="qualification__calender">
-                                <i className="uil uil-calendar-alt"></i> 02/2023 - 05/2023
-                            </div>
-                        </div>
-
-                        <div>
-                            <span className="qualification__rounder"></span>
-                            <span className="qualification__line"></span>
-                        </div>
-                    </div>
-
-                    <div className="qualification__data">
                         <div></div>
 
                         <div>
@@ -142,17 +127,17 @@ export const Qualification = () => {
                         </div>
 
                         <div>
-                            <h3 className="qualification__title">Moderador</h3>
+                            <h3 className="qualification__title">Moderador de Live</h3>
                             <span className="qualification__subtitle">Twitch</span>
                             <div className="qualification__calender">
-                                <i className="uil uil-calendar-alt"></i> 05/2021 - 04/2025
+                                <i className="uil uil-calendar-alt"></i> 05/2021 - 01/2026
                             </div>
                         </div>
                     </div>
 
                     <div className="qualification__data">
                         <div>
-                            <h3 className="qualification__title">Estágio em Qualidade de Software</h3>
+                            <h3 className="qualification__title">Estágio de verão em Qualidade de Software</h3>
                             <span className="qualification__subtitle">Compass UOL</span>
                             <div className="qualification__calender">
                                 <i className="uil uil-calendar-alt"></i> 11/2024 - 04/2025

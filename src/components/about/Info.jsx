@@ -7,14 +7,14 @@ export const Info = () => {
         <i class='bx bx-award about__icon'></i>
 
             <h3 className="about__title">Experiência</h3>
-            <span className="about__subtitle">3 anos</span>
+            <span className="about__subtitle">4 anos</span>
         </div>
 
         <div className="about__box">
         <i class='bx bx-briefcase about__icon'></i>
 
             <h3 className="about__title">Completado</h3>
-            <span className="about__subtitle">+25 Projetos</span>
+            <span className="about__subtitle">+20 Projetos</span>
         </div>
 
         <div className="about__box">
