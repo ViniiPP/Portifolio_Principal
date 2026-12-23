@@ -47,6 +47,23 @@ export const projectsData = [
     isFeatured: true,
   },
   {
+    id: 'Tuberculose-Prediction',
+    title: 'Tuberculosis LTFU Prediction',
+    shortDescription:
+      'Modelo de Machine Learning para prever o risco de abandono do tratamento de Tuberculose, integrado a uma API FastAPI e Dashboard clínico.',
+    fullDescription:
+      'Projeto de Inteligência Artificial para a saúde pública que prevê o risco de abandono (Loss to Follow-up) no tratamento da Tuberculose, treinando modelos (Redes Neurais e HistGradientBoost) em dados reais do SINAN (mais de 500 mil registros). O projeto é estruturado de ponta a ponta: do pré-processamento focado em evitar target leakage à exposição do modelo vencedor via API REST (FastAPI) na nuvem Render. Conta ainda com uma interface web para uso da equipe médica em tempo real e um dashboard em PowerBI para auditoria e acompanhamento dinâmico de indicadores epidemiológicos.',
+    coverImage: '/assets/ltfu_logoBlack.png',
+    gallery: ['/assets/ltfu_1.png', '/assets/ltfu_2.png', '/assets/ltfu_3.png', '/assets/ltfu_4.png', '/assets/ltfu_5.png', '/assets/ltfu_6.png', '/assets/ltfu_7.png', '/assets/ltfu_8.png'],
+    stacks: ['HTML', 'CSS', 'JavaScript', 'FastAPI', 'Machine Learning', 'Python', 'PowerBI'],
+    links: {
+      github: 'https://github.com/ViniiPP/Tuberculose-Prediction',
+      demo: 'https://tuberculose-prediction.onrender.com',
+      figma: null,
+    },
+    isFeatured: true,
+  },
+  {
     id: 'cura',
     title: 'Cura — Deck Hospitalar',
     shortDescription:
@@ -80,6 +97,25 @@ export const projectsData = [
     links: {
       github: 'https://github.com/ViniiPP/SendLy-Transferencia-p2p',
       demo: 'https://sendlytransfer.vercel.app',
+      figma: null,
+    },
+    isFeatured: true,
+  },
+  {
+    id: 'Seasonal-Fall',
+    title: 'Biblioteca de efeitos sazonais para sites',
+    shortDescription:
+      'Biblioteca TypeScript de animações sazonais com partículas em Canvas 2D, oferecendo efeitos visuais dinâmicos de folhas, flores e neve para aplicações web.',
+    fullDescription: 
+    'Biblioteca JavaScript/TypeScript desenvolvida para adicionar animações sazonais a aplicações web, utilizando Canvas 2D para renderizar partículas de forma leve e otimizada. O projeto oferece quatro estações (primavera, verão, outono e inverno), cada uma com elementos visuais próprios, como folhas, flores, folhagens e flocos de neve. Possui configurações personalizáveis de velocidade, quantidade, tamanho, cores e opacidade das partículas, além de suporte à continuidade das animações durante a rolagem da página. Conta com integração opcional para React 18 ou superior, compatibilidade com Next.js, suporte a telas HiDPI e acessibilidade por meio de prefers-reduced-motion. Desenvolvida sem dependências em tempo de execução, com foco em desempenho, flexibilidade e facilidade de integração.',
+    coverImage: '/assets/logo_Seasonal_Fall.png',
+    gallery: [
+      '/assets/seasonal-fall-pic1.webp','/assets/seasonal-fall-pic2.webp',
+    ],
+    stacks: ['TypeScript', 'JavaScript', 'Canvas 2D', 'Reactd', 'HTML5', 'NPM'],
+    links: {
+      github: "https://github.com/ViniiPP/Seasonal-Fall",
+      demo: null,
       figma: null,
     },
     isFeatured: true,
@@ -164,7 +200,7 @@ export const projectsData = [
       demo: 'https://leading-page-agro.vercel.app',
       figma: null,
     },
-    isFeatured: true,
+    isFeatured: false,
   },
   {
     id: 'chat-websocket',
@@ -179,23 +215,6 @@ export const projectsData = [
     links: {
       github: 'https://github.com/ViniiPP/Chat-Websocket',
       demo: 'https://chat-websocket-rr3f.onrender.com',
-      figma: null,
-    },
-    isFeatured: true,
-  },
-  {
-    id: 'Tuberculose-Prediction',
-    title: 'Tuberculosis LTFU Prediction',
-    shortDescription:
-      'Modelo de Machine Learning para prever o risco de abandono do tratamento de Tuberculose, integrado a uma API FastAPI e Dashboard clínico.',
-    fullDescription:
-      'Projeto de Inteligência Artificial para a saúde pública que prevê o risco de abandono (Loss to Follow-up) no tratamento da Tuberculose, treinando modelos (Redes Neurais e HistGradientBoost) em dados reais do SINAN (mais de 500 mil registros). O projeto é estruturado de ponta a ponta: do pré-processamento focado em evitar target leakage à exposição do modelo vencedor via API REST (FastAPI) na nuvem Render. Conta ainda com uma interface web para uso da equipe médica em tempo real e um dashboard em PowerBI para auditoria e acompanhamento dinâmico de indicadores epidemiológicos.',
-    coverImage: '/assets/ltfu_logoBlack.png',
-    gallery: ['/assets/ltfu_1.png', '/assets/ltfu_2.png', '/assets/ltfu_3.png', '/assets/ltfu_4.png', '/assets/ltfu_5.png', '/assets/ltfu_6.png', '/assets/ltfu_7.png', '/assets/ltfu_8.png'],
-    stacks: ['HTML', 'CSS', 'JavaScript', 'FastAPI', 'Machine Learning', 'Python', 'PowerBI'],
-    links: {
-      github: 'https://github.com/ViniiPP/Tuberculose-Prediction',
-      demo: 'https://tuberculose-prediction.onrender.com',
       figma: null,
     },
     isFeatured: true,
